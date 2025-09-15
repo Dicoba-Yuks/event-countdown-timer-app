@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Countdown</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Wadah utama untuk seluruh aplikasi -->
+    <div class="countdown-container">
+        <h2>Event Countdown Timer</h2>
+        <p>Enter the date and time of your event:</p>
+
+        <!-- Mengelompokkan input tanggal dan tombol Start -->
+        <div class="input-group">
+            <input type="datetime-local" id="event-date"> <!-- fitur HTML5 yang menyediakan pemilih tanggal dan waktu yang mudah digunakan -->
+            <button id="start-button">Start</button>
+        </div>
+        
+        <!-- Wadah untuk menampilkan semua unit waktu (hari, jam, menit, detik) -->
+        <div class="countdown" id="countdown">
+            <div>
+                <span id="days">00</span>
+                <p>Days</p>
+            </div>
+            
+            <!-- Setiap <span> memiliki ID unik (id="days", id="hours", dll.)
+            yang akan digunakan di JavaScript untuk memperbarui angka hitungan mundur 
+            -->
+            <div>
+                <span id="hours">00</span>
+                <p>Hours</p>
+            </div>
+            <div>
+                <span id="minutes">00</span>
+                <p>Minutes</p>
+            </div>
+            <div>
+                <span id="seconds">00</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
